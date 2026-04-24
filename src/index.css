@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF8A00;
+  --color-primary-light: #FF9B26;
+  --color-primary-dark: #FF6B00;
+  --color-secondary: #FFF6EC;
+  --color-background: #FDFBFA;
+  --color-surface: #FFFFFF;
+  --color-text: #2D3748;
+  --color-text-muted: #718096;
+  
+  --font-sans: 'Inter', -apple-system, sans-serif;
+  
+  --border-radius-xl: 1.5rem;
+  --border-radius-2xl: 2rem;
+  --border-radius-3xl: 2.5rem;
+}
+
+@layer base {
+  :root {
+    background-color: #E2E8F0; /* Darker outer bg for contrast against the phone frame */
+    color: var(--color-text);
+    font-family: var(--font-sans);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+  }
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E2E8F0;
+  border-radius: 4px;
+}
